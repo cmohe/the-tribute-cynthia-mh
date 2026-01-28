@@ -1,0 +1,29 @@
+h1{
+    background: #EACA20;
+    margin: auto;
+    padding: 70px;
+    text-align: center;
+}
+h2{
+    background-color: black;
+    margin: auto;
+    padding: 15px;
+    text-align: center;
+    color: white;
+}
+figure{
+    background: 399px  #A195C5;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+h3 + ul{
+    text-align: center;
+    margin: 100px;
+}
+footer{
+    background-color: #EACA20;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
